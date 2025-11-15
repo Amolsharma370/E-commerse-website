@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+     @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+    <title>cart</title>
+</head>
+<body>
+    <header>
+      <nav>
+        <div class="n1">
+          <div class="box box-1">
+            <div class="cont">India's Number one E-coomerse Website</div>
+            <div class="login">
+              <a href="# " class="n1l">LOGIN</a>
+              <a href="# " class="n1l">SIGN UP</a>
+            </div>
+          </div>
+        </div>
+        <div class="n2">
+          <div class="box box-2">
+            <div class="mlogo">
+              <img src="./public/ChatGPT Image Oct 24, 2025, 09_58_39 AM.png" alt="logo" class="logo">
+            </div>
+            <div class="navlink">
+              <ul class="navul">
+                <li class="ni">
+                  <a href="/">HOME</a>
+                </li>
+                <li class="ni">
+                  <a href="/">ABOUT</a>
+                </li>
+                <li class="ni">
+                 <a href="#">PRODUCTS</a>
+                </li>
+                <li class="ni">
+                  <a href="/">CONTACT</a>
+                </li>
+                <li class="ni">
+                  <a href="./cart.html" class="cart" id="cartimg">
+                    <i class="fa-solid fa-cart-shopping"><span id="totalpro">0</span> </i> 
+                    
+                  </a>
+                </li>
+              </ul>
+
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+     
+  <div id="cart-container" class="cart-container">
+    
+  </div>
+
+  
+  <template id="cart-item-template">
+    <div class="cart-item" id="ci">
+      <div class="cart-left">
+        <span class="cart-category"></span>
+        <img src="" alt="Product" class="cart-image">
+        <h3 class="cart-title"></h3>
+      </div>
+
+      <div class="cart-right">
+        <span class="cart-price"></span>
+        <div class="quantity-controls">
+          <button class="quantity-btn" id="plus">+</button>
+          <span class="quantity-value"></span>
+          <button class="quantity-btn" id="minus">-</button>
+        </div>
+        <button class="remove-btn">Remove</button>
+      </div>
+    </div>
+  </template>
+  <div class="asdf">
+   <div class="offer-box">
+    <h3>Selected Offer Summary</h3>
+    <div class="line-item">
+      <span class="label">Sub Total:$</span>
+      <span class="value" id="pp"></span>
+    </div>
+    <div class="line-item">
+      <span class="label">Tax:</span>
+      <span class="value">$50</span>
+    </div>
+    <div class="line-item total">
+      <span class="label">Final Total: $</span>
+      <span class="value" id="fp"></span>
+    </div>
+   </div>
+  </div>
+<footer class="foot">
+      <div class="hea">
+        <img src="./public/ChatGPT Image Oct 24, 2025, 09_58_39 AM.png" alt="" class="fi">
+        <div class="qw">Thanks for visiting us </div>
+      </div>
+      <div class="st">
+        <h1 class="er">SHOPPING</h1>
+        <ul class="gh">
+          <li>Computer</li>
+          <li>Laptop</li>
+          <li>excessories</li>
+          <li>phone</li>
+        </ul>
+      </div>
+      <div class="experien">
+        <h1 class="er">EXPERIENCE</h1>
+        <ul class="gh">
+          <li>Contact us</li>
+          <li>Payment Methods</li>
+          <li>Delivery</li>
+          <li>Return and Exchange</li>
+        </ul>
+      </div>
+      
+
+    </footer>
+
+    <!-- <script type="module" src="/src/main.js"></script> -->
+    <script type="module" src="/src/cartmain.js"></script>
+  </body>
+</html>
