@@ -7,7 +7,7 @@
     "price": 999.99,
     "stock": 50,
     "description": "Powerful laptop with a quad-core i5 processor, 8GB RAM, 256GB SSD, and a 14-inch FHD display.",
-    "image": "./public/lp.png",
+    "image": "/lp.png",
     "oprice":1500
   },
   {
@@ -18,7 +18,7 @@
     "price": 699.99,
     "stock": 120,
     "description": "Sleek smartphone featuring a 6.5-inch AMOLED display, 128GB storage, and 5G connectivity.",
-    "image": "./public/sp.png",
+    "image": "/sp.png",
     "oprice":1500
   },
   {
@@ -29,7 +29,7 @@
     "price": 199.99,
     "stock": 80,
     "description": "Noise-cancelling wireless headphones with 30-hour battery life and deep bass sound.",
-    "image": "./public/hp.png",
+    "image": "/hp.png",
     "oprice":1500
   },
   {
@@ -40,7 +40,7 @@
     "price": 249.99,
     "stock": 75,
     "description": "Stylish smartwatch with fitness tracking, heart rate monitoring, and 7-day battery life.",
-    "image": "./public/swatch.jpeg",
+    "image": "/swatch.jpeg",
     "oprice":1500
   },
   {
@@ -51,7 +51,7 @@
     "price": 59.99,
     "stock": 200,
     "description": "Ergonomic gaming mouse with RGB lighting, adjustable DPI up to 16000, and 8 programmable buttons.",
-    "image": "./public/mouse.jpeg",
+    "image": "/mouse.jpeg",
     "oprice":1500
   }
 ]
